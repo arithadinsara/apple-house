@@ -24,8 +24,8 @@ const reasons = [
   },
   {
     icon: Truck,
-    title: "Fast delivery",
-    body: `Flat ${formatPrice(siteConfig.shippingFlat)} shipping, and free over ${formatPrice(siteConfig.freeShippingOver)}.`,
+    title: "Delivery",
+    body: "Overseas deliveries are not currently available.",
   },
   {
     icon: Wrench,
