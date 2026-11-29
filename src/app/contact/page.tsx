@@ -2,12 +2,11 @@ import { ContactForm } from "@/components/contact/ContactForm";
 import { Container } from "@/components/layout/Container";
 import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/config/site";
-import { greetingMessage, whatsappHref } from "@/lib/whatsapp";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: `Contact ${siteConfig.name} by WhatsApp, email, or the form on this page.`,
+  description: `Contact ${siteConfig.name} by email or the form on this page. Available for the Japanese region.`,
 };
 
 export default function ContactPage() {
@@ -16,7 +15,7 @@ export default function ContactPage() {
       <div>
         <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">Contact</h1>
         <p className="mt-4 max-w-md text-muted-foreground">
-          Ask about stock, battery health, or an order. WhatsApp is the fastest way in while online payments are paused.
+          Ask about stock, battery health, or an order. We reply by email.
         </p>
         <dl className="mt-8 space-y-4 text-sm">
           <div>
@@ -28,14 +27,12 @@ export default function ContactPage() {
             </dd>
           </div>
           <div>
-            <dt className="text-muted-foreground">WhatsApp</dt>
-            <dd className="font-medium">+{siteConfig.whatsappNumber}</dd>
+            <dt className="text-muted-foreground">Shipping</dt>
+            <dd className="font-medium">Available for the Japanese region</dd>
           </div>
         </dl>
-        <Button asChild className="mt-6 bg-[#25D366] text-white hover:bg-[#1ebe5d]">
-          <a href={whatsappHref(greetingMessage())} target="_blank" rel="noreferrer">
-            Chat with us
-          </a>
+        <Button asChild className="mt-6">
+          <a href={`mailto:${siteConfig.email}`}>Email us</a>
         </Button>
       </div>
       <div className="rounded-3xl bg-card p-6 shadow-card">

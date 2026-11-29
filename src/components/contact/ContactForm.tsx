@@ -27,7 +27,7 @@ export function ContactForm() {
       className="space-y-4"
       noValidate
       onSubmit={form.handleSubmit(() => {
-        toast.success("Message noted. We'll reply by email — or reach us faster on WhatsApp.");
+        toast.success("Message noted. We'll reply by email.");
         form.reset();
       })}
     >

@@ -21,10 +21,10 @@ export default function AboutPage() {
             Apple House By Aritha is an independent reseller. We sell brand new and certified pre-owned iPhones, from the 11 Pro to the 15 Pro Max, and we say so plainly on every listing.
           </p>
           <p>
-            Used phones are tested for display, cameras, Face ID, speakers, buttons, and battery health. New phones ship with a {siteConfig.warrantyMonths.new}-month warranty. Used phones ship with a {siteConfig.warrantyMonths.used}-month warranty. If something is off, you can reach us on WhatsApp.
+            Used phones are tested for display, cameras, Face ID, speakers, buttons, and battery health. New phones ship with a {siteConfig.warrantyMonths.new}-month warranty. Used phones ship with a {siteConfig.warrantyMonths.used}-month warranty. If something is off, email us and we will help.
           </p>
           <p>
-            We are not Apple, and we don&apos;t pretend to be. Prices, stock, and the WhatsApp number live in a few config files so the shop can be updated without a database.
+            We are not Apple, and we don&apos;t pretend to be. Orders are available for the Japanese region.
           </p>
         </div>
         <Button asChild className="mt-8">

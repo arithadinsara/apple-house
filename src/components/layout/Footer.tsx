@@ -1,7 +1,6 @@
 import { Logo } from "@/components/layout/Logo";
 import { Container } from "@/components/layout/Container";
 import { siteConfig } from "@/config/site";
-import { greetingMessage, whatsappHref } from "@/lib/whatsapp";
 import Link from "next/link";
 
 const shopLinks = [
@@ -47,11 +46,6 @@ export function Footer() {
                 </Link>
               </li>
             ))}
-            <li>
-              <a href={whatsappHref(greetingMessage())} target="_blank" rel="noreferrer" className="hover:text-foreground">
-                WhatsApp
-              </a>
-            </li>
             <li>
               <a href={`mailto:${siteConfig.email}`} className="hover:text-foreground">
                 {siteConfig.email}
