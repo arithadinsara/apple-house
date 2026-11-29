@@ -29,8 +29,8 @@ const reasons = [
   },
   {
     icon: Wrench,
-    title: "Real support",
-    body: "Message Apple House on WhatsApp before or after you buy. A person replies.",
+    title: "Japan only",
+    body: "We ship within Japan. Email us before or after you buy, and a person replies.",
   },
 ];
 

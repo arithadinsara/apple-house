@@ -1,7 +1,7 @@
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { Providers } from "@/components/layout/Providers";
-import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
+import { RegionNotice } from "@/components/layout/RegionNotice";
 import { CartDrawer } from "@/components/cart/CartDrawer";
 import { siteConfig } from "@/config/site";
 import type { Metadata, Viewport } from "next";
@@ -68,7 +68,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <CartDrawer />
           <main id="main">{children}</main>
           <Footer />
-          <WhatsAppButton />
+          <RegionNotice />
         </Providers>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       </body>
