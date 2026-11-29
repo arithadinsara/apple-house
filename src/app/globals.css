@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 240 14% 96%;
+  --foreground: 240 6% 8%;
+  --card: 0 0% 100%;
+  --card-foreground: 240 6% 8%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 240 6% 8%;
+  --primary: 240 6% 8%;
+  --primary-foreground: 0 0% 98%;
+  --secondary: 240 6% 92%;
+  --secondary-foreground: 240 6% 10%;
+  --muted: 240 8% 93%;
+  --muted-foreground: 240 4% 42%;
+  --accent: 240 6% 92%;
+  --accent-foreground: 240 6% 10%;
+  --border: 240 6% 88%;
+  --input: 240 6% 88%;
+  --ring: 240 5% 20%;
+  --radius: 1rem;
+}
+
+.dark {
+  --background: 240 6% 6%;
+  --foreground: 0 0% 98%;
+  --card: 240 5% 9%;
+  --card-foreground: 0 0% 98%;
+  --popover: 240 5% 9%;
+  --popover-foreground: 0 0% 98%;
+  --primary: 0 0% 98%;
+  --primary-foreground: 240 6% 8%;
+  --secondary: 240 4% 16%;
+  --secondary-foreground: 0 0% 98%;
+  --muted: 240 4% 14%;
+  --muted-foreground: 240 5% 70%;
+  --accent: 240 4% 16%;
+  --accent-foreground: 0 0% 98%;
+  --border: 240 4% 18%;
+  --input: 240 4% 18%;
+  --ring: 0 0% 80%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  min-height: 100vh;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: hsl(var(--foreground));
+  color: hsl(var(--background));
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  border-radius: 999px;
+  background: white;
+  color: black;
+  padding: 0.6rem 1rem;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-marquee,
+  .animate-float {
+    animation: none !important;
+  }
+}
