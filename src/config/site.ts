@@ -7,7 +7,7 @@ export const siteConfig = {
   url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
   /** Digits only, international format. Override with NEXT_PUBLIC_WHATSAPP_NUMBER. */
   whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "94770000000",
-  email: "hello@applehouse.example",
+  email: "apple-house-by-aritha@gmail.com",
   shippingFlat: 1500,
   freeShippingOver: 200000,
   warrantyMonths: {
